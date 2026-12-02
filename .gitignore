@@ -1,0 +1,19 @@
+# macOS and editor files
+.DS_Store
+.idea/
+.vscode/
+*~
+*.swp
+*.swo
+
+# Local environment settings (keep shareable examples)
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Private keys and credential bundles
+*.key
+*.pem
+*.p12
+*.pfx

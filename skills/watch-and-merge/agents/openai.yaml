@@ -1,0 +1,6 @@
+interface:
+  display_name: "Watch and Merge"
+  short_description: "Push PRs, fix CI and feedback, and merge"
+  default_prompt: "Use $watch-and-merge to open PRs for the current changes, fix CI and review feedback, and merge once ready."
+policy:
+  allow_implicit_invocation: false
