@@ -46,3 +46,15 @@ Keep each skill directory intact so its `SKILL.md`, `agents/openai.yaml`, and an
 ```
 
 To add a new skill, create `skills/<skill-name>/SKILL.md` (plus `agents/openai.yaml` and optional `references/` or `scripts/` directories) and add it to the list above.
+
+## Validation
+
+Run the repository validator locally (also enforced by CI on pull requests to `main`):
+
+```bash
+python3 scripts/validate.py
+```
+
+## License
+
+[MIT](LICENSE)
